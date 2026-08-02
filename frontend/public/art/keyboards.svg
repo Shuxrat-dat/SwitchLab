@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title">
+  <title id="title">Switchyard mechanical keyboard illustration</title>
+  <rect width="1200" height="800" fill="#d7a441"/>
+  <g fill="#15161a" opacity=".12">
+    <circle cx="80" cy="80" r="4"/><circle cx="160" cy="80" r="4"/><circle cx="240" cy="80" r="4"/>
+    <circle cx="80" cy="160" r="4"/><circle cx="160" cy="160" r="4"/><circle cx="240" cy="160" r="4"/>
+  </g>
+  <g transform="translate(180 235) rotate(-4 420 170)">
+    <rect width="840" height="340" rx="28" fill="#15161a"/>
+    <rect x="24" y="24" width="792" height="292" rx="18" fill="#22242a"/>
+    <g fill="#f7f5ef">
+      <rect x="58" y="60" width="74" height="62" rx="6"/><rect x="146" y="60" width="74" height="62" rx="6"/>
+      <rect x="234" y="60" width="74" height="62" rx="6"/><rect x="322" y="60" width="74" height="62" rx="6"/>
+      <rect x="410" y="60" width="74" height="62" rx="6"/><rect x="498" y="60" width="74" height="62" rx="6"/>
+      <rect x="586" y="60" width="74" height="62" rx="6"/><rect x="674" y="60" width="74" height="62" rx="6"/>
+      <rect x="58" y="136" width="92" height="62" rx="6"/><rect x="164" y="136" width="74" height="62" rx="6"/>
+      <rect x="252" y="136" width="74" height="62" rx="6"/><rect x="340" y="136" width="74" height="62" rx="6"/>
+      <rect x="428" y="136" width="74" height="62" rx="6"/><rect x="516" y="136" width="74" height="62" rx="6"/>
+      <rect x="604" y="136" width="144" height="62" rx="6"/>
+      <rect x="58" y="212" width="150" height="62" rx="6"/><rect x="222" y="212" width="360" height="62" rx="6"/>
+      <rect x="596" y="212" width="152" height="62" rx="6"/>
+    </g>
+    <rect x="674" y="60" width="74" height="62" rx="6" fill="#2957ff"/>
+  </g>
+</svg>

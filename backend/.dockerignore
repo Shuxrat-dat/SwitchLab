@@ -1,0 +1,5 @@
+target
+.env
+Dockerfile
+README.md
+tests

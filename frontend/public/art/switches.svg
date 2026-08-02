@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title">
+  <title id="title">Mechanical keyboard switch illustration</title>
+  <rect width="1200" height="800" fill="#2957ff"/>
+  <g transform="translate(220 105)">
+    <path d="M170 480v145M590 480v145" stroke="#15161a" stroke-width="28" stroke-linecap="round"/>
+    <rect x="70" y="245" width="620" height="300" rx="36" fill="#15161a"/>
+    <rect x="108" y="278" width="544" height="220" rx="24" fill="#f7f5ef"/>
+    <path d="M260 278v-95c0-46 38-84 84-84h70c46 0 84 38 84 84v95" fill="#ff5c4d"/>
+    <rect x="302" y="77" width="154" height="180" rx="20" fill="#d7a441"/>
+    <path d="M379 115v104" stroke="#15161a" stroke-width="22"/>
+    <path d="M162 388h436" stroke="#15161a" stroke-width="18" stroke-dasharray="24 18"/>
+  </g>
+  <text x="70" y="95" fill="#f7f5ef" font-family="monospace" font-size="28" letter-spacing="5">SWITCH / SERVICEABLE</text>
+</svg>

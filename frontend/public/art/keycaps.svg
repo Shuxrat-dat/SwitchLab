@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title">
+  <title id="title">Mechanical keyboard keycap set illustration</title>
+  <rect width="1200" height="800" fill="#f7f5ef"/>
+  <g transform="translate(120 130)" stroke="#15161a" stroke-width="9">
+    <g fill="#15161a">
+      <rect x="0" y="0" width="170" height="150" rx="16"/><rect x="195" y="0" width="170" height="150" rx="16"/>
+      <rect x="390" y="0" width="170" height="150" rx="16"/><rect x="585" y="0" width="170" height="150" rx="16"/>
+      <rect x="780" y="0" width="170" height="150" rx="16"/>
+      <rect x="0" y="180" width="220" height="150" rx="16"/><rect x="245" y="180" width="170" height="150" rx="16"/>
+      <rect x="440" y="180" width="170" height="150" rx="16"/><rect x="635" y="180" width="315" height="150" rx="16"/>
+    </g>
+    <rect x="0" y="360" width="280" height="150" rx="16" fill="#ff5c4d"/>
+    <rect x="305" y="360" width="450" height="150" rx="16" fill="#d7a441"/>
+    <rect x="780" y="360" width="170" height="150" rx="16" fill="#2957ff"/>
+  </g>
+  <g fill="#f7f5ef" font-family="monospace" font-size="34" text-anchor="middle">
+    <text x="205" y="220">ESC</text><text x="400" y="220">FN</text><text x="595" y="220">DEV</text>
+    <text x="790" y="220">OPS</text><text x="985" y="220">µ</text>
+  </g>
+  <text x="120" y="710" fill="#15161a" font-family="monospace" font-size="28" letter-spacing="5">PBT / CHERRY PROFILE / REV. 04</text>
+</svg>
